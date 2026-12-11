@@ -1,5 +1,7 @@
 project:
   type: website
+  resources:
+    - _redirects
 
 website:
   title: "Zajichek Stats"
